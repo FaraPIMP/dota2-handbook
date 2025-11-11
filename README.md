@@ -4,9 +4,9 @@
 
 ---
 
-## � Скриншоты
+## Скриншоты
 
-![Скриншот 1](screenshots/image1.png)
+![Скриншот 1](screenshots/image.png)
 
 ---
 
